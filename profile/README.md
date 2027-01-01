@@ -112,7 +112,7 @@ Most of our code is in private repositories.
 
 - **Search** the web and local places as JSON or over MCP: [hottub.tech/developers](https://hottub.tech/developers)
 - **News**, free and without a key, over HTTP or MCP: [hottub.news/llms.txt](https://hottub.news/llms.txt)
-- **Hottub’s public groups, events and places**, to read: [joinhottub.com/agents.md](https://joinhottub.com/agents.md)
+- **Hottub’s public groups, events and places** as JSON: [joinhottub.com/api/community/v1](https://joinhottub.com/api/community/v1)
 
 Questions? Write to [feedback@joinhottub.com](mailto:feedback@joinhottub.com).
 
