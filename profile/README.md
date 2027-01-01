@@ -101,7 +101,8 @@ Around it we make everyday tools: search, radio, news, a calendar, email and mor
 
 ## Code on GitHub
 
-- **[Heart](https://github.com/joinhottub/heartlang)**, an open-source language for music and small WebAssembly programs, built on Blood. [Play a beat with it](https://heart.hottub.tech).
+- **[Heart](https://github.com/joinhottub/heartlang)**, an open-source language for music and small WebAssembly programs, built on Blood. [Get it with one line](https://github.com/joinhottub/heartlang#get-heart), or [play a beat](https://heart.hottub.tech).
+- **[LeanRust](https://github.com/joinhottub/leanrust)** proves what a Rust function promises, for every input, with the Lean 4 kernel.
 - **[News clients](https://github.com/joinhottub/hottub-news-clients)** for JavaScript and Python, with tools for AI agents.
 - **[depwatch](https://github.com/joinhottub/depwatch)** lists what a JavaScript monorepo depends on and says which updates matter.
 - **[react-poster-video](https://github.com/joinhottub/react-poster-video)** is a cover video for React that always has its picture to fall back on.
