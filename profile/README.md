@@ -4,13 +4,13 @@
 
 Around it we make everyday tools: search, radio, news, a calendar, email and more. We write them in Rust and WebAssembly.
 
-## Open today
+## What we make
 
 <table>
   <tr><th colspan="3" align="left">Meet people</th></tr>
   <tr>
     <td width="54"><a href="https://joinhottub.com"><img src="https://raw.githubusercontent.com/joinhottub/.github/main/profile/icons/hottub.png" width="28" height="28" alt=""></a></td>
-    <td width="200"><a href="https://joinhottub.com"><b>Hottub</b></a></td>
+    <td><a href="https://joinhottub.com"><b>Hottub</b></a></td>
     <td>Small groups around the things you enjoy. Free, for adults 18 and older.</td>
   </tr>
   <tr>
@@ -99,7 +99,7 @@ Around it we make everyday tools: search, radio, news, a calendar, email and mor
   </tr>
 </table>
 
-## Code here
+## Code on GitHub
 
 - **[Heart](https://github.com/joinhottub/heartlang)**, an open-source language for music and small WebAssembly programs, built on Blood. [Play a beat with it](https://heart.hottub.tech).
 - **[News clients](https://github.com/joinhottub/hottub-news-clients)** for JavaScript and Python, with tools for AI agents.
